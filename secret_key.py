@@ -1,0 +1,2 @@
+import os
+os.environ["OPENAI_API_KEY"] = "sk-YOUR_API_KEY_HERE"
